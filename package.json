@@ -1,0 +1,42 @@
+{
+  "name": "dkg-sbom-provenance",
+  "version": "0.1.0",
+  "description": "SLSA v1.0 & CycloneDX/SPDX Software Supply-Chain and OSV/CVE Attestation ContextGraph for OriginTrail DKG v10 (WM -> Curator -> SWM -> Verifiable Memory).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "dkg-sbom-provenance": "./src/cli.mjs",
+    "dkg-sbom-provenance-mcp": "./src/mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node src/cli.mjs demo",
+    "mcp": "node src/mcp.mjs"
+  },
+  "keywords": [
+    "origintrail",
+    "dkg",
+    "dkg-v10",
+    "sbom",
+    "cyclonedx",
+    "spdx",
+    "slsa",
+    "osv",
+    "cve",
+    "supply-chain",
+    "mcp",
+    "rdf",
+    "sparql"
+  ],
+  "author": "animus3d",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/animus3d/dkg-sbom-provenance.git"
+  }
+}
